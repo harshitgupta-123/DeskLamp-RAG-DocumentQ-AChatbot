@@ -1,0 +1,9 @@
+# Streamlit theme - "late night study session"
+# Deep indigo desk, warm lamp-amber accent.
+[theme]
+base = "dark"
+primaryColor = "#FFB454"
+backgroundColor = "#12141D"
+secondaryBackgroundColor = "#1B1F2E"
+textColor = "#E9E7E0"
+font = "sans serif"

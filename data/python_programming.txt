@@ -1,0 +1,15 @@
+Python Programming Basics
+
+Python is a high-level, interpreted programming language created by Guido van Rossum and first released in 1991. It was designed with an emphasis on code readability, using significant indentation instead of curly braces to define code blocks, which makes it a popular first language for beginners.
+
+Python is dynamically typed, meaning you don't need to declare a variable's type before using it - the interpreter figures it out at runtime. For example, writing "x = 5" creates an integer, while "x = 'hello'" creates a string, using the same variable name.
+
+The language supports multiple programming paradigms, including procedural, object-oriented, and functional programming. This flexibility is one reason Python is used across so many different fields: web development (with frameworks like Django and Flask), data science and machine learning (with libraries like pandas, NumPy, and scikit-learn), automation and scripting, and even game development.
+
+Python's package ecosystem is managed primarily through pip, the default package installer, which downloads libraries from the Python Package Index (PyPI). Virtual environments, created with tools like venv or conda, let developers keep dependencies for different projects separate so they don't conflict with each other.
+
+Common built-in data structures in Python include lists (ordered, changeable collections), tuples (ordered, unchangeable collections), dictionaries (key-value pairs), and sets (unordered collections of unique items). List comprehensions are a distinctive Python feature that let you build a new list in a single readable line, such as "[x*2 for x in range(10)]".
+
+Python 2 and Python 3 are the two major versions of the language, but Python 2 reached its official end of life on January 1, 2020, meaning it no longer receives security updates. Nearly all modern Python development now uses Python 3.
+
+Because of its gentle learning curve and huge community, Python is often recommended as a first programming language, and it remains one of the most popular languages in the world according to surveys like the TIOBE Index and Stack Overflow's annual developer survey.
